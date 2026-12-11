@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "Se você usar este pipeline, cite a versão exata empregada na análise."
+title: "bragatti-qeeg: pipeline normatizado de EEG quantitativo"
+abstract: >-
+  Núcleo normatizado de processamento e análise de EEG quantitativo
+  (pré-processamento, controle de vigilância, entropia de permutação,
+  conectividade de fase e amplitude, métricas de grafo e Network Noise
+  Index), com parâmetros fixos e justificados, usado de forma idêntica e
+  versionada nos estudos do grupo.
+type: software
+authors:
+  - family-names: Bragatti
+    given-names: José Augusto
+    orcid: "https://orcid.org/0000-0002-7963-561X"
+license: MIT
+repository-code: "https://github.com/qeeg-lab-bragatti/bragatti-qeeg"
+version: 0.1.0
+date-released: 2026-12-11
+# doi: a atribuir via Zenodo no primeiro release
+keywords:
+  - EEG
+  - quantitative EEG
+  - epilepsy
+  - functional connectivity
+  - permutation entropy
+  - wPLI
+  - graph theory
+  - Network Noise Index
