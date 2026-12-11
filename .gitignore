@@ -1,0 +1,21 @@
+# Dados — nunca versionar dados de paciente
+data/
+*.edf
+*.bdf
+*.set
+*.fdt
+*.vhdr
+*.vmrk
+*.eeg
+*.fif
+*.csv
+*.xlsx
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+
+# Sistema
+.DS_Store
